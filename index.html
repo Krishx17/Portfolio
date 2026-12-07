@@ -3,23 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Krishnesh Chaurasia — Salesforce Designer & Developer</title>
+<title>Krishnesh Chaurasia — Salesforce Consultant & Developer</title>
 <meta name="description" content="Salesforce Developer specializing in Lightning Web Components, ERP integration, Experience Cloud, and AI-powered SDLC automation. Hire on Fiverr for clean, scalable CRM architecture.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0E1620;
-    --panel:#16202C;
-    --panel-edge:#223040;
-    --paper:#F2EEE4;
-    --slate:#8C9AA8;
-    --amber:#E0A458;
-    --amber-soft:#E0A45822;
-    --wire:#5FA8A0;
-    --wire-soft:#5FA8A055;
-    --radius:10px;
+    --ink:#ffffff;
+    --panel:#f7f4fb;
+    --panel-edge:#e3dbea;
+    --paper:#24212b;
+    --slate:#625b6a;
+    --amber:#c6a9dc;
+    --amber-soft:#c6a9dc44;
+    --wire:#76528e;
+    --wire-soft:#76528e55;
+    --radius:8px;
     --maxw:1120px;
   }
   *{box-sizing:border-box;}
@@ -32,12 +29,12 @@
     margin:0;
     background:var(--ink);
     color:var(--paper);
-    font-family:'IBM Plex Sans', sans-serif;
+    font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
     -webkit-font-smoothing:antialiased;
     line-height:1.55;
   }
   h1,h2,h3,h4{
-    font-family:'Space Grotesk', sans-serif;
+    font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
     margin:0;
     font-weight:600;
     letter-spacing:-0.01em;
@@ -523,6 +520,74 @@
   }
   .footer-inner a{text-decoration:none; color:var(--slate);}
   .footer-inner a:hover{color:var(--amber);}
+
+  body, h1, h2, h3, h4, .nav-mark, .hero-meta strong{
+    font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+  }
+  .mono, .eyebrow, .hero-meta div, .section-tag, .service-card .field-tag,
+  .case-industry, .case-stack span, .project-card .stat, .project-links a,
+  .cred-card .cred-label, .skill-group h4, .platform-row a{
+    font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+  }
+  h1, h2, h3, h4, .mono, .nav-mark, .eyebrow, .section-tag,
+  .service-card .field-tag, .case-industry, .cred-card .cred-label, .skill-group h4{letter-spacing:0;}
+  .nav{background:rgba(255,255,255,.92);}
+  .hero{background:linear-gradient(135deg,#f9f6fc 0%,#e0cbe9 65%,#c9b4e1 100%);}
+  .hero h1{font-size:3.4rem;}
+  .hero h1 em, .project-card .stat, .skill-group h4{color:#705088;}
+  .service-card .field-tag{color:#705088;}
+  .nav-cta, .btn-primary{background:#b89ad0; color:#21182a;}
+  .nav-links a:hover, .platform-row a:hover{color:var(--wire);}
+  .schema-label{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill:#4e4656;}
+  .schema-label-center{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill:#21182a;}
+  .case-stack span{background:#fff;}
+  .project-card{background:var(--panel);}
+  .showcase{background:#f8f5fb;}
+  .carousel-heading{display:flex; align-items:end; justify-content:space-between; gap:24px; margin-bottom:28px;}
+  .carousel-heading .section-head{margin-bottom:0;}
+  .carousel-controls{display:flex; align-items:center; gap:8px; flex-shrink:0;}
+  .carousel-controls button{width:44px; height:44px; border:1px solid #cdbbd9; border-radius:50%; background:#fff; color:#4e385b; font-size:1.35rem; cursor:pointer;}
+  .carousel-controls button:hover{background:#e8d9ef;}
+  .carousel-track{display:flex; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; scrollbar-color:#b89ad0 transparent; padding-bottom:12px;}
+  .carousel-track > *{scroll-snap-align:start; flex:0 0 100%; min-width:0;}
+  .showcase-slide{margin:0;}
+  .showcase-slide img{display:block; width:100%; aspect-ratio:5 / 3; object-fit:contain; background:#e9e3ee; border-radius:8px;}
+  .showcase-slide figcaption{display:flex; justify-content:space-between; gap:20px; padding:16px 0 4px;}
+  .showcase-slide h3{font-size:1.2rem;}
+  .showcase-slide p{margin:4px 0 0; color:var(--slate);}
+  .showcase-slide .slide-type{color:var(--wire); font-size:.8rem; font-weight:600; white-space:nowrap;}
+  .scenario-track > *{flex-basis:calc((100% - 20px) / 2);}
+  .scenario-card{border:1px solid var(--panel-edge); border-radius:8px; background:#fff; padding:28px;}
+  .scenario-card .case-industry{border:0; border-radius:0; padding:0;}
+  .scenario-card h3{font-size:1.3rem; margin:12px 0 20px;}
+  .scenario-card h4{font-size:.76rem; text-transform:uppercase; color:var(--wire); margin-top:18px;}
+  .scenario-card p{color:var(--slate); margin:6px 0 0;}
+  .contact-section{background:linear-gradient(125deg,#dfcbe9,#c8b3df); scroll-margin-top:85px;}
+  .contact-layout{display:grid; grid-template-columns:1fr 1.15fr; gap:64px; align-items:start;}
+  .contact-layout .section-head{margin:0;}
+  .contact-form{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  .contact-form label{display:grid; gap:6px; font-size:.88rem; font-weight:600;}
+  .contact-form .full{grid-column:1 / -1;}
+  .contact-form input, .contact-form textarea{width:100%; border:1px solid #bba8c9; border-radius:6px; padding:12px; background:#fff; color:var(--paper); font:inherit;}
+  .contact-form textarea{resize:vertical; min-height:120px;}
+  .contact-form button{border:0; cursor:pointer; justify-content:center; background:#2e2338; color:#fff;}
+  .contact-note{color:#56495f; font-size:.82rem; margin:0;}
+  @media (max-width:760px){
+    .hero h1{font-size:2.4rem;}
+    .carousel-heading{align-items:flex-start;}
+    .scenario-track > *{flex-basis:100%;}
+    .contact-layout{grid-template-columns:1fr; gap:30px;}
+    .showcase-slide figcaption{display:block;}
+    .showcase-slide .slide-type{display:block; margin-top:8px;}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 20px;}
+    .nav-inner{padding:14px 20px;}
+    .hero h1{font-size:2.1rem;}
+    .contact-form{grid-template-columns:1fr;}
+    .contact-form .full{grid-column:auto;}
+    .carousel-heading{gap:12px;}
+  }
 </style>
 </head>
 <body>
@@ -536,23 +601,23 @@
       <li><a href="#projects">Projects</a></li>
       <li><a href="#credentials">Credentials</a></li>
     </ul>
-    <a class="nav-cta" href="https://www.fiverr.com/s/5rWXZa3" target="_blank" rel="noopener">Hire me on Fiverr</a>
+    <a class="nav-cta" href="#contact-form">Contact me</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Salesforce Designer & Developer</span>
+      <span class="eyebrow">Salesforce Consultant & Developer</span>
       <h1>I Design & Develop Salesforce systems that <em>remove friction</em> from how your business runs.</h1>
       <p class="lead">Custom Lightning Web Components, ERP integrations, and Experience Cloud builds for teams who are tired of clunky, click-heavy CRM workflows.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="https://www.fiverr.com/s/5rWXZa3" target="_blank" rel="noopener">Hire me on Fiverr →</a>
-        <a class="btn-ghost" href="#experience">See the work</a>
+        <a class="btn-ghost" href="#work">See the work</a>
       </div>
       <div class="hero-meta">
         <div><strong>4+</strong>industries served</div>
-        <div><strong>2x</strong>promoted in under 2 years</div>
+        <div><strong>10+</strong>solutions designed in Salesforce</div>
         <div><strong>End-to-end</strong>ownership, of every engagement</div>
       </div>
     </div>
@@ -651,11 +716,60 @@
 
 <hr class="divider">
 
+<section class="showcase" id="work">
+  <div class="wrap">
+    <div class="carousel-heading">
+      <div class="section-head">
+        <span class="section-tag">Selected work</span>
+        <h2>Real systems, thoughtfully built.</h2>
+        <p>A closer look at the workflows, automation, and tools behind the work.</p>
+      </div>
+      <div class="carousel-controls" aria-label="Work gallery controls">
+        <button type="button" data-track="work-track" data-direction="-1" aria-label="Previous work image" title="Previous image">&#8592;</button>
+        <button type="button" data-track="work-track" data-direction="1" aria-label="Next work image" title="Next image">&#8594;</button>
+      </div>
+    </div>
+    <div class="carousel-track" id="work-track" tabindex="0" aria-label="Work gallery">
+      <figure class="showcase-slide"><img src="framed_case1_lifecycle.png" alt="Salesforce case lifecycle from intake through closure" loading="lazy"><figcaption><div><h3>Case lifecycle automation</h3><p>A clearer path from intake to resolution.</p></div><span class="slide-type">SALESFORCE / AUTOMATION</span></figcaption></figure>
+      <figure class="showcase-slide"><img src="framed_case2_milestones.png" alt="Salesforce case milestones and SLA tracking" loading="lazy"><figcaption><div><h3>Milestones that stay visible</h3><p>Metadata-driven SLA tracking for case teams.</p></div><span class="slide-type">SALESFORCE / SERVICE</span></figcaption></figure>
+      <figure class="showcase-slide"><img src="framed_cicd1_pass.png" alt="Automated Salesforce test coverage report on a pull request" loading="lazy"><figcaption><div><h3>Confidence in every release</h3><p>Automated validation and coverage feedback on pull requests.</p></div><span class="slide-type">SALESFORCE / CI/CD</span></figcaption></figure>
+      <figure class="showcase-slide"><img src="framed_wb1_decision.png" alt="Risk workbench committee decision pack and residual risk score" loading="lazy"><figcaption><div><h3>A decision-ready risk workbench</h3><p>Review material and risk context in one place.</p></div><span class="slide-type">AI / RISK WORKBENCH</span></figcaption></figure>
+      <figure class="showcase-slide"><img src="framed_wb2_scoring.png" alt="Risk scoring breakdown and audit timeline in the workbench" loading="lazy"><figcaption><div><h3>Scoring you can trace</h3><p>Transparent risk calculations alongside an audit timeline.</p></div><span class="slide-type">AI / RISK WORKBENCH</span></figcaption></figure>
+      <figure class="showcase-slide"><img src="framed_wb3_ai_draft.png" alt="AI-drafted risk assessment highlighting discrepancies and risk signals" loading="lazy"><figcaption><div><h3>AI assistance, human decisions</h3><p>Evidence-aware drafts help reviewers focus on the important questions.</p></div><span class="slide-type">AI / RISK WORKBENCH</span></figcaption></figure>
+      <figure class="showcase-slide"><img src="framed_wb4_policy.png" alt="Governed policy register with committee-approved sources" loading="lazy"><figcaption><div><h3>Governed policy sources</h3><p>A reviewed register keeps assessment references accountable.</p></div><span class="slide-type">AI / RISK WORKBENCH</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="solutions">
+  <div class="wrap">
+    <div class="carousel-heading">
+      <div class="section-head">
+        <span class="section-tag">Problems & solutions</span>
+        <h2>Less friction. More meaningful work.</h2>
+        <p>A few examples of the challenges behind the implementations.</p>
+      </div>
+      <div class="carousel-controls" aria-label="Problem and solution controls">
+        <button type="button" data-track="solution-track" data-direction="-1" aria-label="Previous scenario" title="Previous scenario">&#8592;</button>
+        <button type="button" data-track="solution-track" data-direction="1" aria-label="Next scenario" title="Next scenario">&#8594;</button>
+      </div>
+    </div>
+    <div class="carousel-track scenario-track" id="solution-track" tabindex="0" aria-label="Problem and solution examples">
+      <article class="scenario-card"><span class="case-industry">Insurance / User experience</span><h3>Too many clicks for everyday updates</h3><h4>The challenge</h4><p>Teams had to navigate standard record pages and repeatedly save individual changes.</p><h4>The solution</h4><p>Rebuilt the experience with dynamic Lightning components, a row-based layout, and auto-save on blur to reduce repetitive interactions.</p></article>
+      <article class="scenario-card"><span class="case-industry">Paint & coatings / Service</span><h3>Complex cases needed consistent follow-through</h3><h4>The challenge</h4><p>Different business units needed the right resolver groups, deadlines, and escalation rules throughout the case lifecycle.</p><h4>The solution</h4><p>Designed a metadata-driven framework for case routing, milestones, and SLA escalations, with rules managed through configuration.</p></article>
+      <article class="scenario-card"><span class="case-industry">Salesforce / Release automation</span><h3>Release issues were harder to spot early</h3><h4>The challenge</h4><p>Teams needed clear, timely feedback on deployment validation and test coverage before changes reached QA.</p><h4>The solution</h4><p>Co-built a GitHub Actions pipeline that validates Salesforce changes and reports test results and coverage on pull requests.</p></article>
+      <article class="scenario-card"><span class="case-industry">Financial crime / AI</span><h3>Risk reviews need speed and accountability</h3><h4>The challenge</h4><p>Reviewers need to bring evidence, policy, risk scores, and decisions together without handing judgment to AI.</p><h4>The solution</h4><p>Built a workbench with explainable scoring, evidence-aware AI drafts, human decisions, and an auditable history.</p></article>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
 <section id="experience">
   <div class="wrap">
     <div class="section-head">
       <span class="section-tag">Experience</span>
-      <h2>Engagements across insurance, manufacturing, healthcare & Paint & Coating industryr</h2>
+      <h2>Engagements across insurance, manufacturing, healthcare & the paint and coating industry</h2>
     </div>
     <div class="cases">
       <div class="case-card">
@@ -809,7 +923,7 @@
       <div class="skill-group">
         <h4>Backend & DevOps</h4>
         <div class="skill-pills">
-          <span>Node.js</span><span>Express.js</span><span>Docker</span><span>CI/CD</span><span>GitHub Actions</span><span>REST / SAP APIs</span><span>File System APIs</span>
+          <span>Node.js</span><span>Express.js</span><span>Docker</span><span>CI/CD</span><span>GitHub Actions</span><span>REST / SAP APIs</span><span>Claude Code</span><span>Workflow Pipeline Automation</span><span>Agentic Development</span>
         </div>
       </div>
       <div class="skill-group">
@@ -825,6 +939,25 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact-form">
+  <div class="wrap contact-layout">
+    <div class="section-head">
+      <span class="section-tag">Start a conversation</span>
+      <h2>Tell me what you're working on.</h2>
+      <p>Share a little about your project and how I can reach you.</p>
+    </div>
+    <form class="contact-form" action="https://formsubmit.co/krishneshchaurasia@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New portfolio inquiry">
+      <label>Full name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+      <label class="full">Phone number <span>(optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="full">Message<textarea name="message" required></textarea></label>
+      <button class="btn-primary full" type="submit">Send message &#8594;</button>
+      <p class="contact-note full">Your details will be sent securely through FormSubmit.</p>
+    </form>
   </div>
 </section>
 
@@ -851,5 +984,15 @@
   </div>
 </footer>
 
+<script>
+  document.querySelectorAll('[data-track]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const track = document.getElementById(button.dataset.track);
+      const slide = track.firstElementChild;
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      track.scrollBy({left: Number(button.dataset.direction) * (slide.getBoundingClientRect().width + gap), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    });
+  });
+</script>
 </body>
 </html>
